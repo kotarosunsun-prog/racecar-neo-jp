@@ -1,5 +1,5 @@
-title: "自律走行ミニカーで学ぶロボティクス入門"
-summary: "Beaver Works Summer Institute（BWSI）で使われている自律走行ミニカー「RACECAR Neo」のプログラムをもとに、日本の中高生向けに筆者が個人で書いた解説書です。MIT・BWSI とは関係がありません。オンライン事前コースの9章に沿って、シミュレータで車を動かしながら、PID 制御、LIDAR による壁沿い走行、機械学習までを学びます。"
+title: "ミニカーで学ぶ 自動運転制御入門 — はじめてのプログラムから、自分で走る車まで"
+summary: "Beaver Works Summer Institute（BWSI）で使われている自律走行ミニカー「RACECAR Neo」のプログラムをもとに、日本の中高生向けに筆者が個人で書いた解説書です。MIT・BWSI とは関係がありません。オンライン事前コースの9章に沿って、はじめてのプログラムから、PID 制御、LIDAR による壁沿い走行や障害物よけ、機械学習まで、シミュレータで車を動かしながら自動運転の制御を学びます。"
 topics: ["robotics", "python", "ros2", "electronics", "beginners"]
 published: false
 price: 0
