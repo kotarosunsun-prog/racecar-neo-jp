@@ -258,14 +258,18 @@ def text(img, v, car_px, steer):
     f_sub = ImageFont.truetype(FONT_BOLD, 40, index=0)
     f_foot = ImageFont.truetype(FONT_REG, 30, index=0)
     x = 70
-    d.text((x, 92), "自律走行ミニカーで学ぶ", font=f_small, fill=v["accent"])
-    d.text((x, 150), "ロボティクス", font=f_title, fill="#F8F9FA")
-    d.text((x, 272), "入門", font=f_title, fill="#F8F9FA")
+    f_sub = ImageFont.truetype(FONT_BOLD, 36, index=0)
+    d.text((x, 92), "ミニカーで学ぶ", font=f_small, fill=v["accent"])
+    d.text((x, 150), "自動運転", font=f_title, fill="#F8F9FA")
+    d.text((x, 272), "制御入門", font=f_title, fill="#F8F9FA")
     d.rectangle([x, 418, x + 90, 424], fill=v["accent"])
-    d.text((x, 446), "センサで見て、考えて、走る。", font=f_sub, fill="#DEE2E6")
+    d.text((x, 446), "はじめてのプログラムから、", font=f_sub, fill="#DEE2E6")
+    head = "自分で走る車まで、"
+    d.text((x, 494), head, font=f_sub, fill="#DEE2E6")
+    d.text((x + d.textlength(head, font=f_sub), 494), "この一冊で。", font=f_sub, fill=v["accent"])
     # no MIT or BWSI name on the cover (MIT's use-of-name policy): only what the book is based on
     d.text((x, 1296), "RACECAR Neo をもとにした、個人制作の解説書", font=f_foot, fill="#ADB5BD")
-    d.text((x, 1338), "中学生・高校生のための Python とロボット", font=f_foot, fill="#ADB5BD")
+    d.text((x, 1338), "中学生・高校生のための Python と自動運転", font=f_foot, fill="#ADB5BD")
     return img
 
 
